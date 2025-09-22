@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevBox</title>
+    <script type="module" src="./js/formPost.js"></script>
+    <script type="module" src="./js/dataManager.js"></script>
+    <script type="module" src="./js/formRead.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+
+<body>
+    <h1>Ajouter un dossier</h1>
+    <form id="folderForm">
+        <fieldset class="grid">
+            <input type="text" name="dossier" id="folderName" placeholder="Ajouter un dossier">
+            <button type="submit">Soumettre</button>
+        </fieldset>
+
+    </form>
+    <h1>Ajouter une URL</h1>
+    <form id="urlForm">
+        <fieldset class="grid">
+            <input type="text" name="dossier" id="file" placeholder="Dossier">
+            <input name="nom" type="text" placeholder="nom" id="nom" name="nom">
+            <input type="text" placeholder="url" id="url" name="url">
+
+
+            <button type="submit">Soumettre</button>
+        </fieldset>
+    </form>
+
+    <h1>Liste des urls</h1>
+    <div id="urlList">
+
+    </div>
+</body>
+
+</html>
